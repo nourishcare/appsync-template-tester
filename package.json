@@ -75,7 +75,7 @@
     "watch": "tsc -w --resolveJsonModule",
     "prepare": "npm run build"
   },
-  "version": "1.2.1",
+  "version": "1.2.2",
   "overrides": {
     "uuid": "$uuid",
     "moment": "$moment"
